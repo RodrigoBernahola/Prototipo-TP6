@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parque Ecológico - Confirmación</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="confirmacion-card">
+            <div class="success-icon">✓</div>
+            <h1>¡Compra Exitosa!</h1>
+            <p class="success-message">Tu compra ha sido procesada correctamente.</p>
+            <p>Se ha enviado un correo electrónico con los detalles de tu compra.</p>
+            
+            <div class="detalles-compra">
+                <h3>Detalles de la Compra</h3>
+                <p><strong>Método de Pago:</strong> <span id="metodoPago"></span></p>
+                <p><strong>Fecha de Visita:</strong> <span id="fechaVisita"></span></p>
+                <p><strong>Cantidad de Entradas:</strong> <span id="cantidadEntradas"></span></p>
+                <p><strong>Total:</strong> $<span id="totalPrecio"></span></p>
+            </div>
+            
+            <a href="index.html" class="btn btn-primary">Volver al Inicio</a>
+        </div>
+    </div>
+    
+    <script src="confirmacion.js"></script>
+</body>
+</html>
