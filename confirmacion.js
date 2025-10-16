@@ -10,6 +10,3 @@ document.getElementById("metodoPago").textContent = datosCompra.metodoPago
 document.getElementById("fechaVisita").textContent = new Date(datosCompra.fechaVisita).toLocaleDateString("es-ES")
 document.getElementById("cantidadEntradas").textContent = datosCompra.cantidad
 document.getElementById("totalPrecio").textContent = datosCompra.total
-
-// Limpiar datos de sesión después de mostrar
-// sessionStorage.clear(); // Comentado para permitir ver los datos, descomentar en producción

@@ -75,8 +75,10 @@ document.getElementById("cantidadEntradas").addEventListener("input", function (
     calcularTotal(); // Llamamos a calcularTotal para que se actualice si la cantidad cambia
 });
 
-// Inicializar con 1 entrada
-document.getElementById("cantidadEntradas").dispatchEvent(new Event("change"))
+// Inicializar con 1 entrada y asegurar que los listeners se apliquen
+const cantidadInput = document.getElementById("cantidadEntradas");
+cantidadInput.dispatchEvent(new Event("input")); // Usamos 'input' para ser consistentes
+agregarListenersCalculoTotal(); // Llamamos la función una vez al cargar la página
 
 function agregarListenersCalculoTotal() {
   const cantidad = Number.parseInt(document.getElementById("cantidadEntradas").value)

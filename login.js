@@ -1,21 +1,17 @@
 // Credenciales hardcodeadas
-const USUARIOS_VALIDOS = {
-  user: "admin123",
+const CREDENCIALES_USUARIO = {
+  username: "user", 
   password: "pass123",
 }
-
 document.getElementById("loginForm").addEventListener("submit", (e) => {
   e.preventDefault()
-
-    console.log(USUARIOS_VALIDOS.name);
-    console.log(USUARIOS_VALIDOS.password)
 
   const username = document.getElementById("username").value
   const password = document.getElementById("password").value
   const errorMessage = document.getElementById("errorMessage")
 
   // Validar credenciales
-  if (USUARIOS_VALIDOS.user === username && USUARIOS_VALIDOS.password === password) {
+  if (CREDENCIALES_USUARIO.username === username && CREDENCIALES_USUARIO.password === password) {
     // Guardar usuario en sessionStorage
     sessionStorage.setItem("usuario", username)
     // Redirigir a página de compra
