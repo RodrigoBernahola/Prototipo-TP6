@@ -18,19 +18,14 @@ const hoy = new Date().toISOString().split("T")[0]
 document.getElementById("fechaVisita").setAttribute("min", hoy)
 
 // Generar campos de entradas dinámicamente
-
-// Generar campos de entradas dinámicamente
 document.getElementById("cantidadEntradas").addEventListener("input", function () {
     // 1. Convertimos el valor a número
     let cantidad = Number.parseInt(this.value);
 
     // 2. VALIDACIÓN INMEDIATA: Verificamos si la cantidad excede el máximo
     if (cantidad > 10) {
-        // Mostramos una alerta al usuario (opcional, pero recomendado)
         alert("El máximo de entradas que puedes comprar es 10.");
-        // Corregimos el valor en el campo
         this.value = 10;
-        // Actualizamos nuestra variable 'cantidad' al valor corregido
         cantidad = 10;
     }
 
@@ -40,7 +35,6 @@ document.getElementById("cantidadEntradas").addEventListener("input", function (
         cantidad = 1;
     }
 
-    // El resto de tu código para generar los campos permanece igual
     const container = document.getElementById("entradasContainer");
     container.innerHTML = "";
 
